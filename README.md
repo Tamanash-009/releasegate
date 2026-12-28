@@ -4,7 +4,7 @@
 
 **Ship with evidence, not with assumptions.** ReleaseGate is a privacy-first, deterministic release preflight for JavaScript projects. It is a read-only Node CLI and an installable browser companion. It separates structural findings from evidence that still requires independent verification.
 
-![ReleaseGate desktop preview](docs/preview-desktop.png)
+![ReleaseGate desktop preview](docs/preview-v1.1-desktop.png)
 
 ## Why this exists
 
@@ -61,7 +61,7 @@ Exit codes:
 
 Use `--help` for an overview. Import `report.json` in the browser to review or export it. Imported results are prominently marked as unverified; the browser does not independently authenticate the CLI producer.
 
-![Release report with pass, fail and review categories](docs/preview-report.png)
+![Release report with pass, fail and review categories](docs/preview-v1.1-report.png)
 
 ## Architecture
 
@@ -86,7 +86,7 @@ flowchart LR
 
 No database, credentials, analytics, model or network dependency is needed. Browser source and imported JSON are rendered as text, not executed.
 
-<img src="docs/preview-mobile.png" alt="ReleaseGate mobile preview" width="320">
+<img src="docs/preview-v1.1-mobile.png" alt="ReleaseGate mobile preview" width="320">
 
 ## Testing and verification
 
