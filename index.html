@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f3ee">
+<meta name="description" content="A local-first release evidence preflight for JavaScript projects. Separate inspected facts from release claims.">
+<title>ReleaseGate — Ship with evidence</title>
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<noscript><p role="alert" class="notice">ReleaseGate requires JavaScript to inspect artifacts locally.</p></noscript>
+<a class="skip" href="#main">Skip to workspace</a>
+<header class="topbar">
+<a class="brand" href="./" aria-label="ReleaseGate home"><img src="icons/logo.svg" alt="" width="40" height="40"><span>ReleaseGate<span class="edition"> / 1.0</span></span></a>
+<nav aria-label="Main navigation"><button class="quiet" id="about">How it works</button><button class="quiet" id="install" hidden>Install app</button><span class="local-dot"><i></i> Local inspection</span></nav>
+</header>
+<main id="main">
+<section class="hero">
+<div><span class="eyebrow">RELEASE ENGINEERING / EVIDENCE FIRST</span><h1>Ship with<br> <em>evidence.</em></h1><p>A release is more than a green badge. Inspect your repository artifacts, surface missing evidence and know what still needs human review.</p>
+<div class="hero-actions"><button id="sample" class="primary">Try a fictional release <span aria-hidden="true">&gt;</span></button><button id="start" class="secondary">Inspect your project</button></div></div>
+<aside class="hero-note"><div class="note-label"><span>01 / THE RULE</span><span>■</span></div><p>Present<br>≠ <em>verified</em></p><div class="note-foot">A declared command is not an executed test. A link is not a live deployment. ReleaseGate keeps them separate.</div></aside>
+</section>
+<section class="workspace" aria-labelledby="workspace-title">
+<div class="section-heading"><div><span class="eyebrow">02 / WORKSPACE</span><h2 id="workspace-title">Preflight report</h2></div><div class="workspace-actions"><label class="button secondary file-control">Import CLI JSON<input type="file" id="report-file" accept=".json,application/json" aria-label="Import CLI JSON report"></label><button id="export" class="secondary" disabled>Export JSON ↓</button></div></div>
+<p id="notice" class="notice" role="status">Preparing local checks… Your data remains on this device.</p>
+<div class="columns">
+<section class="source-card" aria-labelledby="source-heading">
+<div class="card-top"><span class="kicker">SOURCE ARTIFACTS</span><span class="small-badge">Paste or import</span></div>
+<h3 id="source-heading">Check the basics</h3>
+<p>Use the exact files for the revision you intend to ship. Nothing is saved automatically.</p>
+<form id="check-form">
+<label for="manifest">01 <code>package.json</code></label>
+<textarea id="manifest" maxlength="500000" spellcheck="false" rows="7" placeholder='{"name":"my-project","version":"1.0.0"}'></textarea>
+<label for="readme">02 <code>README.md</code></label>
+<textarea id="readme" maxlength="500000" rows="7" placeholder="# My project&#10;## Quick start&#10;..."></textarea>
+<label for="testlog">03 Test log <span class="optional">optional</span></label>
+<textarea id="testlog" maxlength="500000" rows="3" spellcheck="false" placeholder="# pass 12&#10;# fail 0"></textarea>
+<button class="primary run" type="submit">Inspect artifacts <span aria-hidden="true">→</span></button>
+</form>
+<div class="cli-note"><span class="kicker">INSPECT FILES FROM DISK</span><p>Run the read-only CLI from the repository clone. It checks actual relative targets without executing scripts.</p><code>node bin/releasegate.mjs . --json</code></div>
+</section>
+<section id="results" class="result-card" aria-label="Release evidence results">
+<div class="card-top"><span class="kicker">RELEASE RECORD</span><span id="source-badge" class="small-badge">Not inspected</span></div>
+<div id="empty"><div class="empty-icon" aria-hidden="true">⊞</div><h3 id="report-heading">No report yet.</h3><p>Inspect a manifest and README, run the fictional sample, or import a CLI report.</p><p class="muted">No score is calculated until evidence is supplied.</p></div>
+<div id="report" hidden>
+<div class="result-header"><div><h3 id="project-title"></h3><p id="report-date" class="muted"></p></div><span id="verdict" class="verdict"></span></div>
+<div class="stats" aria-label="Check counts"><div><span id="pass-count">0</span><small>Pass</small></div><div><span id="fail-count">0</span><small>Failed</small></div><div><span id="review-count">0</span><small>Review</small></div></div>
+<div class="bar" aria-hidden="true"><progress id="coverage" max="100" value="0"></progress></div>
+<p id="summary-copy" class="report-copy"></p>
+<div class="filter-row" role="group" aria-label="Filter checks"><button class="filter active" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="fail" type="button" aria-pressed="false">Failed</button><button class="filter" data-filter="review" type="button" aria-pressed="false">Review</button><button class="filter" data-filter="pass" type="button" aria-pressed="false">Passed</button></div>
+<div id="checks" aria-live="polite"></div>
+</div>
+</section>
+</div>
+</section>
+<section class="legend"><div><span class="kicker">03 / READ THE SIGNAL</span><h2>Every check has a boundary.</h2></div><article><span class="legend-dot pass">✓</span><h3>Structure passes</h3><p>Only the specific static check passed. It is not an end-to-end certification.</p></article><article><span class="legend-dot review">?</span><h3>Manual review</h3><p>Requires a fresh run, independent destination check, or human review.</p></article><article><span class="legend-dot fail">×</span><h3>Failure</h3><p>A structural problem or supplied failure marker. Fix it before release.</p></article></section>
+</main>
+<footer><span><img src="icons/logo.svg" alt="" width="24" height="24"> ReleaseGate · 1.0</span><span>Built for deliberate shipping. No AI, no accounts, no analytics.</span></footer>
+<dialog id="about-dialog"><div class="dialog-inner"><div class="card-top"><span class="kicker">A NOTE ON EVIDENCE</span><button id="close-about" class="quiet" aria-label="Close dialog">Close ×</button></div><h2>Understand the scope.</h2><p>ReleaseGate reads text and runs deterministic heuristics. It does not execute uploaded code, verify an imported report's provenance, fetch URLs, certify security, or prove deployment readiness.</p><ol><li>Paste the manifest, README and optionally a TAP-style test log.</li><li>Use the local CLI to inspect actual relative README targets.</li><li>Review failures, run tests and build, then perform a signed-out release smoke test.</li><li>Export the JSON report. Treat its source and timestamp as contextual, not cryptographic proof.</li></ol></div></dialog>
+</body></html>
