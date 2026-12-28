@@ -1,5 +1,7 @@
 # ReleaseGate
 
+[**Try the live app →**](https://releasegate-delta.vercel.app/)
+
 **Ship with evidence, not with assumptions.** ReleaseGate is a privacy-first, deterministic release preflight for JavaScript projects. It is a read-only Node CLI and an installable browser companion. It separates structural findings from evidence that still requires independent verification.
 
 ![ReleaseGate desktop preview](docs/preview-desktop.png)
