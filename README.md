@@ -79,6 +79,8 @@ Use `--help` for an overview. Import `report.json` in the browser to review or e
 
 ## Architecture
 
+![ReleaseGate architecture: local checkout and pasted browser content feed deterministic checks, JSON report renderer and explicit download; manual release tests remain separate](docs/architecture.svg)
+
 ```mermaid
 flowchart LR
     A["Local checkout"] --> B["Read-only Node CLI"]
