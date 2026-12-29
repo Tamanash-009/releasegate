@@ -1,0 +1,105 @@
+<svg role="img" aria-label="ReleaseGate architecture" width="404pt" height="492pt"
+ viewBox="0.00 0.00 404.40 492.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 467.2)">
+<title>architecture</title>
+<polygon fill="#f7f8fa" stroke="transparent" points="-25.2,25.2 -25.2,-467.2 379.2,-467.2 379.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="155.5" y="-421.2" font-family="DejaVu Sans" font-size="21.00" fill="#1c2532">ReleaseGate &#160;/ &#160;Architecture</text>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M73,-374.81C73,-366.18 73,-355.56 73,-346.03"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="75.73,-345.83 73,-338.03 70.27,-345.83 75.73,-345.83"/>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M107.73,-301.99C128.21,-291.97 154.26,-279.21 175.89,-268.62"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="177.25,-271 183.05,-265.11 174.84,-266.09 177.25,-271"/>
+</g>
+<!-- B&#45;&gt;E -->
+<g id="edge5" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M75.14,-301.92C78.29,-276.69 84.21,-229.33 87.86,-200.14"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="90.61,-200.14 88.87,-192.06 85.19,-199.46 90.61,-200.14"/>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M187.58,-228.99C169.96,-219.14 147.62,-206.66 128.87,-196.17"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="129.75,-193.54 121.61,-192.11 127.09,-198.3 129.75,-193.54"/>
+</g>
+<!-- D&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>D&#45;&gt;C</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M229.37,-301.81C227.53,-293.09 225.25,-282.34 223.23,-272.75"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="225.88,-272.1 221.6,-265.03 220.54,-273.22 225.88,-272.1"/>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M110.72,-155.82C124.53,-143.79 143.12,-127.6 158.12,-114.54"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="160.22,-116.33 164.31,-109.15 156.63,-112.22 160.22,-116.33"/>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" d="M184,-72.81C184,-64.18 184,-53.56 184,-44.03"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="186.73,-43.83 184,-36.03 181.27,-43.83 186.73,-43.83"/>
+</g>
+<!-- H&#45;&gt;F -->
+<g id="edge8" class="edge">
+<title>H&#45;&gt;F</title>
+<path fill="none" stroke="#35556a" stroke-width="1.65" stroke-dasharray="5,2" d="M258.07,-155.82C244.11,-143.79 225.32,-127.6 210.16,-114.54"/>
+<polygon fill="#35556a" stroke="#35556a" stroke-width="1.65" points="211.6,-112.18 203.91,-109.15 208.03,-116.31 211.6,-112.18"/>
+<text text-anchor="middle" x="281.5" y="-130" font-family="DejaVu Sans" font-size="10.00" fill="#52616e">separate evidence</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M120.5,-411C120.5,-411 25.5,-411 25.5,-411 19.5,-411 13.5,-405 13.5,-399 13.5,-399 13.5,-387 13.5,-387 13.5,-381 19.5,-375 25.5,-375 25.5,-375 120.5,-375 120.5,-375 126.5,-375 132.5,-381 132.5,-387 132.5,-387 132.5,-399 132.5,-399 132.5,-405 126.5,-411 120.5,-411"/>
+<text text-anchor="middle" x="73" y="-389.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Local checkout</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M134,-338C134,-338 12,-338 12,-338 6,-338 0,-332 0,-326 0,-326 0,-314 0,-314 0,-308 6,-302 12,-302 12,-302 134,-302 134,-302 140,-302 146,-308 146,-314 146,-314 146,-326 146,-326 146,-332 140,-338 134,-338"/>
+<text text-anchor="middle" x="73" y="-316.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Read&#45;only Node CLI</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M304.5,-265C304.5,-265 131.5,-265 131.5,-265 125.5,-265 119.5,-259 119.5,-253 119.5,-253 119.5,-241 119.5,-241 119.5,-235 125.5,-229 131.5,-229 131.5,-229 304.5,-229 304.5,-229 310.5,-229 316.5,-235 316.5,-241 316.5,-241 316.5,-253 316.5,-253 316.5,-259 310.5,-265 304.5,-265"/>
+<text text-anchor="middle" x="218" y="-243.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Shared deterministic checks</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M278,-338C278,-338 188,-338 188,-338 182,-338 176,-332 176,-326 176,-326 176,-314 176,-314 176,-308 182,-302 188,-302 188,-302 278,-302 278,-302 284,-302 290,-308 290,-314 290,-314 290,-326 290,-326 290,-332 284,-338 278,-338"/>
+<text text-anchor="middle" x="233" y="-316.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Browser paste</text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M160,-192C160,-192 22,-192 22,-192 16,-192 10,-186 10,-180 10,-180 10,-168 10,-168 10,-162 16,-156 22,-156 22,-156 160,-156 160,-156 166,-156 172,-162 172,-168 172,-168 172,-180 172,-180 172,-186 166,-192 160,-192"/>
+<text text-anchor="middle" x="91" y="-170.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Versioned JSON report</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M258.5,-109C258.5,-109 109.5,-109 109.5,-109 103.5,-109 97.5,-103 97.5,-97 97.5,-97 97.5,-85 97.5,-85 97.5,-79 103.5,-73 109.5,-73 109.5,-73 258.5,-73 258.5,-73 264.5,-73 270.5,-79 270.5,-85 270.5,-85 270.5,-97 270.5,-97 270.5,-103 264.5,-109 258.5,-109"/>
+<text text-anchor="middle" x="184" y="-87.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Browser report renderer</text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M238,-36C238,-36 130,-36 130,-36 124,-36 118,-30 118,-24 118,-24 118,-12 118,-12 118,-6 124,0 130,0 130,0 238,0 238,0 244,0 250,-6 250,-12 250,-12 250,-24 250,-24 250,-30 244,-36 238,-36"/>
+<text text-anchor="middle" x="184" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Explicit download</text>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M342,-192C342,-192 214,-192 214,-192 208,-192 202,-186 202,-180 202,-180 202,-168 202,-168 202,-162 208,-156 214,-156 214,-156 342,-156 342,-156 348,-156 354,-162 354,-168 354,-168 354,-180 354,-180 354,-186 348,-192 342,-192"/>
+<text text-anchor="middle" x="278" y="-170.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Manual release tests</text>
+</g>
+</g>
+</svg>
