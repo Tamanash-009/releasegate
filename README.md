@@ -4,7 +4,21 @@
 
 **Ship with evidence, not with assumptions.** ReleaseGate is a privacy-first, deterministic release preflight for JavaScript projects. It is a read-only Node CLI and an installable browser companion. It separates structural findings from evidence that still requires independent verification.
 
+## App preview
+
 ![ReleaseGate desktop preview](docs/preview-v1.1-desktop.png)
+
+*Actual application screenshot with fictional demonstration data.*
+
+## Who it is for and why it matters
+
+| Audience | Problem | What they can do |
+| --- | --- | --- |
+| Student developers preparing portfolio releases | README claims are disconnected from test evidence | Inspect pasted project artifacts and distinguish structural failures from manual review. |
+| JavaScript maintainers preparing a release | Review steps are scattered over terminal output and documentation | Run a read-only local CLI and produce a structured report without executing project scripts. |
+| Small development teams reviewing handoffs | Imported test logs are easy to over-trust | Compare the report with independently executed checks and keep unexplained evidence visible. |
+
+**Why use it alongside CI?** ReleaseGate makes the limits of structural inspection explicit, offers portable JSON and keeps open questions visible before publishing. It complements CI and security tooling rather than replacing them.
 
 ## Why this exists
 
